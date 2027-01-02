@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://htetaunghlaing.com/sitemap.xml
